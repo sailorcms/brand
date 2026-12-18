@@ -1,0 +1,36 @@
+/* Sailor colours. Light by default, dark with prefers-color-scheme. */
+:root {
+  --sailor-background: #f4f8fb;
+  --sailor-surface: #ffffff;
+  --sailor-ink: #13283d;
+  --sailor-muted: #4d6479;
+  --sailor-line: #b9cfdd;
+  --sailor-primary: #0b6e7f;
+  --sailor-primary-ink: #ffffff;
+  --sailor-focus: #0b6e7f;
+  --sailor-wave: #9cc3d3;
+  --sailor-jib: #0b6e7f;
+  --sailor-sidebar: #13283d;
+  --sailor-success: #067748;
+  --sailor-warning: #a74d09;
+  --sailor-danger: #b91f2a;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --sailor-background: #0b1620;
+    --sailor-surface: #132638;
+    --sailor-ink: #e2edf5;
+    --sailor-muted: #92aabd;
+    --sailor-line: #22394c;
+    --sailor-primary: #087f8f;
+    --sailor-primary-ink: #ffffff;
+    --sailor-focus: #4ec4d3;
+    --sailor-wave: #2c5068;
+    --sailor-jib: #4ec4d3;
+    --sailor-sidebar: #0b1620;
+    --sailor-success: #7bd389;
+    --sailor-warning: #e3ae55;
+    --sailor-danger: #f97066;
+  }
+}

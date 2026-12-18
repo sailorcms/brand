@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sailor brand profile</title>
+<link rel="icon" href="logo/emblem-tile.svg">
+<link rel="stylesheet" href="colors/tokens.css">
+<style>
+@font-face { font-family: 'Schibsted Grotesk'; src: url('type/schibsted-grotesk.woff2') format('woff2'); font-weight: 400 900; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--sailor-background); color: var(--sailor-ink);
+  font: 16px/1.5 'Schibsted Grotesk', system-ui, sans-serif; }
+main { max-width: 1100px; margin: 0 auto; padding: 48px 24px; display: flex; flex-direction: column; gap: 48px; }
+header { display: flex; flex-direction: column; gap: 12px; }
+header img { height: 48px; width: auto; align-self: flex-start; }
+h1 { margin: 0; font-size: 2rem; font-weight: 800; letter-spacing: -0.025em; }
+h2 { margin: 0; font-size: 1.25rem; font-weight: 800; letter-spacing: -0.02em; display: flex; align-items: center; gap: 12px; }
+h2::before { content: ''; width: 1.25rem; height: 0.5rem; background: var(--sailor-jib); mask: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2020%208%22%20aria-hidden%3D%22true%22%3E%0A%20%20%3Cpath%20d%3D%22M1%204%20C3.5%201%206%201%208.5%204%20S13.5%207%2016%204%20S18.5%201.5%2019%202%22%20fill%3D%22none%22%20stroke%3D%22%23000%22%20stroke-width%3D%221.5%22%20stroke-linecap%3D%22round%22/%3E%0A%3C/svg%3E") center / contain no-repeat; }
+h3 { margin: 0; font-size: 1rem; font-weight: 700; }
+section { display: flex; flex-direction: column; gap: 16px; }
+.item { display: flex; flex-direction: column; gap: 8px; }
+p { margin: 0; color: var(--sailor-muted); max-width: 70ch; }
+.note { font-size: 0.875rem; }
+code { font: 0.8125rem/1.4 ui-monospace, monospace; }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.pair.wide { grid-template-columns: 1fr; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px; }
+figure { margin: 0; }
+.panel { border-radius: 12px; border: 1px solid var(--sailor-line); padding: 24px; min-height: 140px;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; }
+.panel.light { background: #f4f8fb; color: #13283d; }
+.panel.dark { background: #0b1620; color: #e2edf5; }
+.panel img, .panel > svg { height: 56px; width: auto; max-width: 100%; }
+.pair.wide .panel img { width: 100%; height: 48px; }
+.panel.og img { height: auto; width: 100%; border-radius: 8px; }
+.panel figcaption { font: 0.75rem ui-monospace, monospace; opacity: 0.7; }
+.small img, .small > svg { height: 16px !important; }
+.button { display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 8px;
+  background: #0b6e7f; color: #fff; font-weight: 600; }
+.button svg { width: 16px; height: 16px; }
+table { border-collapse: collapse; width: 100%; }
+th, td { text-align: left; padding: 8px 12px 8px 0; border-bottom: 1px solid var(--sailor-line); }
+thead th { font-size: 0.875rem; color: var(--sailor-muted); font-weight: 600; }
+td { white-space: nowrap; }
+td code, th code { vertical-align: middle; }
+.chip { display: inline-block; width: 24px; height: 24px; border-radius: 6px; vertical-align: middle;
+  margin-right: 8px; border: 1px solid rgb(127 127 127 / 0.3); }
+.weights { display: flex; flex-direction: column; gap: 8px; font-size: 1.75rem; letter-spacing: -0.02em; }
+.weights span { display: flex; align-items: center; gap: 16px; }
+.weights code { color: var(--sailor-muted); font-size: 0.8125rem; letter-spacing: 0; }
+.spacing { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 8px; }
+.spacing li { display: flex; align-items: center; gap: 12px; }
+.bar { height: 12px; border-radius: 3px; background: var(--sailor-jib); }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <picture>
+    <source srcset="logo/lockup-dark.svg" media="(prefers-color-scheme: dark)">
+    <img src="logo/lockup-light.svg" alt="Sailor">
+  </picture>
+  <h1>Brand profile</h1>
+  <p>Logo, colours, type, wave and motion, built from <code>source/build.py</code>. The page follows
+  your system's light or dark setting; every asset is shown on both. See <code>README.md</code> for
+  how and where to use each one.</p>
+</header>
+
+<section>
+  <h2>Logo</h2>
+  <div class="grid">
+    <div class="item"><h3>Emblem</h3><div class="pair"><figure class="panel light"><img src="logo/emblem-light.svg" alt=""><figcaption>logo/emblem-light.svg</figcaption></figure><figure class="panel dark"><img src="logo/emblem-dark.svg" alt=""><figcaption>logo/emblem-dark.svg</figcaption></figure></div></div>
+    <div class="item"><h3>Emblem, one colour</h3><div class="pair"><figure class="panel light"><svg xmlns="http://www.w3.org/2000/svg" viewBox="2 3 28 26" fill="currentColor" role="img" aria-label="Sailor">
+  <path d="M15.5 4.5 C22.5 8.5 25.5 14.5 26 20.5 L15.5 20.5 Z"/>
+  <path class="jib" d="M13.5 8 C10.8 11.8 8.6 16.2 8 20.5 L13.5 20.5 Z" opacity="0.6"/>
+  <path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M3.5 25.5 C6.5 23 10.5 28 13.5 25.5 C16.5 23 20.5 28 23.5 25.5 C25.5 23.8 27.3 24.3 28.5 25.2"/>
+</svg><figcaption>logo/emblem.svg</figcaption></figure><figure class="panel dark"><svg xmlns="http://www.w3.org/2000/svg" viewBox="2 3 28 26" fill="currentColor" role="img" aria-label="Sailor">
+  <path d="M15.5 4.5 C22.5 8.5 25.5 14.5 26 20.5 L15.5 20.5 Z"/>
+  <path class="jib" d="M13.5 8 C10.8 11.8 8.6 16.2 8 20.5 L13.5 20.5 Z" opacity="0.6"/>
+  <path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" d="M3.5 25.5 C6.5 23 10.5 28 13.5 25.5 C16.5 23 20.5 28 23.5 25.5 C25.5 23.8 27.3 24.3 28.5 25.2"/>
+</svg><figcaption>logo/emblem.svg</figcaption></figure></div><p class=note>Takes the text colour.</p></div>
+    <div class="item"><h3>Lockup</h3><div class="pair"><figure class="panel light"><img src="logo/lockup-light.svg" alt=""><figcaption>logo/lockup-light.svg</figcaption></figure><figure class="panel dark"><img src="logo/lockup-dark.svg" alt=""><figcaption>logo/lockup-dark.svg</figcaption></figure></div></div>
+    <div class="item"><h3>Wordmark</h3><div class="pair"><figure class="panel light"><img src="logo/wordmark-light.svg" alt=""><figcaption>logo/wordmark-light.svg</figcaption></figure><figure class="panel dark"><img src="logo/wordmark-dark.svg" alt=""><figcaption>logo/wordmark-dark.svg</figcaption></figure></div></div>
+    <div class="item"><h3>App tile</h3><figure class="panel light"><img src="logo/emblem-tile.svg" alt=""><figcaption>logo/emblem-tile.svg</figcaption></figure><p class=note>Below 24 px, use the tile, not the bare emblem.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Colours</h2>
+  <p>As <code>--sailor-*</code> custom properties in <code>colors/tokens.css</code>, and as JSON in
+  <code>colors/tokens.json</code>. Teal is for dark backgrounds only.</p>
+  <table>
+    <thead><tr><th>Token</th><th>Light</th><th>Dark</th></tr></thead>
+    <tbody><tr><th scope="row"><code>--sailor-background</code></th><td><span class="chip" style="background:#f4f8fb"></span><code>#f4f8fb</code></td><td><span class="chip" style="background:#0b1620"></span><code>#0b1620</code></td></tr><tr><th scope="row"><code>--sailor-surface</code></th><td><span class="chip" style="background:#ffffff"></span><code>#ffffff</code></td><td><span class="chip" style="background:#132638"></span><code>#132638</code></td></tr><tr><th scope="row"><code>--sailor-ink</code></th><td><span class="chip" style="background:#13283d"></span><code>#13283d</code></td><td><span class="chip" style="background:#e2edf5"></span><code>#e2edf5</code></td></tr><tr><th scope="row"><code>--sailor-muted</code></th><td><span class="chip" style="background:#4d6479"></span><code>#4d6479</code></td><td><span class="chip" style="background:#92aabd"></span><code>#92aabd</code></td></tr><tr><th scope="row"><code>--sailor-line</code></th><td><span class="chip" style="background:#b9cfdd"></span><code>#b9cfdd</code></td><td><span class="chip" style="background:#22394c"></span><code>#22394c</code></td></tr><tr><th scope="row"><code>--sailor-primary</code></th><td><span class="chip" style="background:#0b6e7f"></span><code>#0b6e7f</code></td><td><span class="chip" style="background:#087f8f"></span><code>#087f8f</code></td></tr><tr><th scope="row"><code>--sailor-primary-ink</code></th><td><span class="chip" style="background:#ffffff"></span><code>#ffffff</code></td><td><span class="chip" style="background:#ffffff"></span><code>#ffffff</code></td></tr><tr><th scope="row"><code>--sailor-focus</code></th><td><span class="chip" style="background:#0b6e7f"></span><code>#0b6e7f</code></td><td><span class="chip" style="background:#4ec4d3"></span><code>#4ec4d3</code></td></tr><tr><th scope="row"><code>--sailor-wave</code></th><td><span class="chip" style="background:#9cc3d3"></span><code>#9cc3d3</code></td><td><span class="chip" style="background:#2c5068"></span><code>#2c5068</code></td></tr><tr><th scope="row"><code>--sailor-jib</code></th><td><span class="chip" style="background:#0b6e7f"></span><code>#0b6e7f</code></td><td><span class="chip" style="background:#4ec4d3"></span><code>#4ec4d3</code></td></tr><tr><th scope="row"><code>--sailor-sidebar</code></th><td><span class="chip" style="background:#13283d"></span><code>#13283d</code></td><td><span class="chip" style="background:#0b1620"></span><code>#0b1620</code></td></tr><tr><th scope="row"><code>--sailor-success</code></th><td><span class="chip" style="background:#067748"></span><code>#067748</code></td><td><span class="chip" style="background:#7bd389"></span><code>#7bd389</code></td></tr><tr><th scope="row"><code>--sailor-warning</code></th><td><span class="chip" style="background:#a74d09"></span><code>#a74d09</code></td><td><span class="chip" style="background:#e3ae55"></span><code>#e3ae55</code></td></tr><tr><th scope="row"><code>--sailor-danger</code></th><td><span class="chip" style="background:#b91f2a"></span><code>#b91f2a</code></td><td><span class="chip" style="background:#f97066"></span><code>#f97066</code></td></tr></tbody>
+  </table>
+</section>
+
+<section>
+  <h2>Type</h2>
+  <p>Schibsted Grotesk in the admin and the wordmark (ExtraBold, tracking −0.025em). sailorcms.io
+  sets text in Geist and code in Geist Mono.</p>
+  <div class="weights">
+    <span style="font-weight:400">Template-driven CMS <code>400</code></span>
+    <span style="font-weight:600">Template-driven CMS <code>600</code></span>
+    <span style="font-weight:800;letter-spacing:-0.025em">Template-driven CMS <code>800</code></span>
+  </div>
+</section>
+
+<section>
+  <h2>Spacing</h2>
+  <p>The admin spaces things in these steps only, as gaps on the container rather than margins on
+  the items. Badges use 2px inside.</p>
+  <ul class="spacing"><li><span class="bar" style="width:4px"></span><code>4px</code></li><li><span class="bar" style="width:8px"></span><code>8px</code></li><li><span class="bar" style="width:12px"></span><code>12px</code></li><li><span class="bar" style="width:16px"></span><code>16px</code></li><li><span class="bar" style="width:24px"></span><code>24px</code></li><li><span class="bar" style="width:32px"></span><code>32px</code></li><li><span class="bar" style="width:48px"></span><code>48px</code></li></ul>
+</section>
+
+<section>
+  <h2>Wave</h2>
+  <div class="grid">
+    <div class="item"><h3>Wave mark</h3><div class="pair"><figure class="panel light"><img src="wave/wave-mark-light.svg" alt=""><figcaption>wave/wave-mark-light.svg</figcaption></figure><figure class="panel dark"><img src="wave/wave-mark-dark.svg" alt=""><figcaption>wave/wave-mark-dark.svg</figcaption></figure></div><p class=note>Before section labels, in place of a dash, as on the headings here.</p></div>
+  </div>
+  <div class="item"><h3>Horizon</h3><div class="pair wide"><figure class="panel light"><img src="wave/horizon-light.svg" alt=""><figcaption>wave/horizon-light.svg</figcaption></figure><figure class="panel dark"><img src="wave/horizon-dark.svg" alt=""><figcaption>wave/horizon-dark.svg</figcaption></figure></div><p class=note>Full width under a hero, stretched.</p></div>
+</section>
+
+<section>
+  <h2>Motion</h2>
+  <p>Water moves only while something is working, and stops when it's done. With reduced motion
+  turned on in your system, everything here stands still.</p>
+  <div class="grid">
+    <div class="item"><h3>The wake</h3><div class="pair"><figure class="panel light"><img src="motion/wake-light.svg" alt=""><figcaption>motion/wake-light.svg</figcaption></figure><figure class="panel dark"><img src="motion/wake-dark.svg" alt=""><figcaption>motion/wake-dark.svg</figcaption></figure></div><p class=note>Inside a button or next to a label while an action runs.</p></div>
+    <div class="item"><h3>The wake, in a button</h3><div class="pair"><figure class="panel light"><span class="button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" role="img" aria-label="Working">
+  <style>
+    .wave { animation: drift 0.9s linear infinite }
+    .back { animation-duration: 1.4s }
+    @keyframes drift { to { transform: translateX(-8px) } }
+    @media (prefers-reduced-motion: reduce) { .wave { animation: none } }
+  </style>
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+    <path class="wave" d="M0 5.5 C2.4 3.5 5.6 7.5 8 5.5 C10.4 3.5 13.6 7.5 16 5.5 C18.4 3.5 21.6 7.5 24 5.5 C26.4 3.5 29.6 7.5 32 5.5"/>
+    <path class="wave back" opacity="0.6" d="M0 10.5 C2.4 8.5 5.6 12.5 8 10.5 C10.4 8.5 13.6 12.5 16 10.5 C18.4 8.5 21.6 12.5 24 10.5 C26.4 8.5 29.6 12.5 32 10.5"/>
+  </g>
+</svg>Saving</span><figcaption>wake.svg in a button</figcaption></figure><figure class="panel dark"><span class="button"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" role="img" aria-label="Working">
+  <style>
+    .wave { animation: drift 0.9s linear infinite }
+    .back { animation-duration: 1.4s }
+    @keyframes drift { to { transform: translateX(-8px) } }
+    @media (prefers-reduced-motion: reduce) { .wave { animation: none } }
+  </style>
+  <g fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+    <path class="wave" d="M0 5.5 C2.4 3.5 5.6 7.5 8 5.5 C10.4 3.5 13.6 7.5 16 5.5 C18.4 3.5 21.6 7.5 24 5.5 C26.4 3.5 29.6 7.5 32 5.5"/>
+    <path class="wave back" opacity="0.6" d="M0 10.5 C2.4 8.5 5.6 12.5 8 10.5 C10.4 8.5 13.6 12.5 16 10.5 C18.4 8.5 21.6 12.5 24 10.5 C26.4 8.5 29.6 12.5 32 10.5"/>
+  </g>
+</svg>Saving</span><figcaption>wake.svg in a button</figcaption></figure></div></div>
+    <div class="item"><h3>The wake on the tile</h3><figure class="panel light"><img src="motion/wake-tile.svg" alt=""><figcaption>motion/wake-tile.svg</figcaption></figure><p class=note>Where the app icon itself is busy.</p></div>
+    <div class="item"><h3>The sail at anchor</h3><div class="pair"><figure class="panel light"><img src="motion/sail-loader-light.svg" alt=""><figcaption>motion/sail-loader-light.svg</figcaption></figure><figure class="panel dark"><img src="motion/sail-loader-dark.svg" alt=""><figcaption>motion/sail-loader-dark.svg</figcaption></figure></div><p class=note>Waiting on a whole page or panel.</p></div>
+  </div>
+  <div class="item"><h3>Header waves while saving</h3><div class="pair wide"><figure class="panel light"><img src="motion/header-waves-light.svg" alt=""><figcaption>motion/header-waves-light.svg</figcaption></figure><figure class="panel dark"><img src="motion/header-waves-dark.svg" alt=""><figcaption>motion/header-waves-dark.svg</figcaption></figure></div><p class=note>Under a page header while it saves; still and in the wave colour at rest.</p></div>
+</section>
+
+<section>
+  <h2>Social images</h2>
+  <div class="grid">
+    <figure class="panel og light"><img src="social/og-light.png" alt=""><figcaption>social/og-light.png</figcaption></figure>
+    <figure class="panel og dark"><img src="social/og-dark.png" alt=""><figcaption>social/og-dark.png</figcaption></figure>
+    <figure class="panel og light"><img src="social/og-light-nb.png" alt=""><figcaption>social/og-light-nb.png</figcaption></figure>
+    <figure class="panel og dark"><img src="social/og-dark-nb.png" alt=""><figcaption>social/og-dark-nb.png</figcaption></figure>
+  </div>
+</section>
+</main>
+</body>
+</html>

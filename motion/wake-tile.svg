@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Working">
+  <style>
+    .wave { animation: drift 1.2s linear infinite }
+    .back { animation-duration: 1.8s }
+    @keyframes drift { to { transform: translateX(-16px) } }
+    @media (prefers-reduced-motion: reduce) { .wave { animation: none } }
+  </style>
+  <defs><clipPath id="tile"><rect width="32" height="32" rx="8"/></clipPath></defs>
+  <rect width="32" height="32" rx="8" fill="#13283d"/>
+  <g clip-path="url(#tile)" fill="none" stroke-width="2.6" stroke-linecap="round">
+    <path class="wave" stroke="#f4f8fb" d="M-16 12.5 C-11.2 8.5 -4.8 16.5 0 12.5 C4.8 8.5 11.2 16.5 16 12.5 C20.8 8.5 27.2 16.5 32 12.5 C36.8 8.5 43.2 16.5 48 12.5"/>
+    <path class="wave back" stroke="#4ec4d3" d="M-16 20.5 C-11.2 16.5 -4.8 24.5 0 20.5 C4.8 16.5 11.2 24.5 16 20.5 C20.8 16.5 27.2 24.5 32 20.5 C36.8 16.5 43.2 24.5 48 20.5"/>
+  </g>
+</svg>
